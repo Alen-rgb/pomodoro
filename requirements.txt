@@ -1,0 +1,6 @@
+# 桌面番茄钟 - 依赖
+# tkinter 是 Python 标准库的一部分，通常无需额外安装
+# 如果提示缺少 tkinter:
+#   Windows: 重新安装 Python 并勾选 "tcl/tk and IDLE"
+#   macOS:   brew install python-tk
+#   Ubuntu:  sudo apt install python3-tk
